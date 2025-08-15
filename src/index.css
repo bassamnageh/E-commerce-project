@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Base styles */
+body {
+  background-color: #f8f9fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #212529;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+a:hover {
+  color: #0d6efd;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Container spacing */
+.container {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* Cards */
+.card {
+  transition: transform 0.2s ease-in-out;
+  border: none;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+}
+.card:hover {
+  transform: scale(1.02);
+}
+
+/* Wishlist icon */
+.wishlist-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  z-index: 10;
+  transition: color 0.3s ease;
+}
+
+/* Badge customization */
+.badge {
+  font-size: 0.75rem;
+  padding: 0.4em 0.6em;
+  border-radius: 0.5rem;
+}
+
+/* Page loader */
+.loader {
+  width: 100%;
+  text-align: center;
+  padding: 50px;
+  font-size: 20px;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  background-color: #fff;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  padding: 10px 0;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+/* Toastify override */
+.Toastify__toast {
+  font-family: inherit;
+  border-radius: 8px;
+}
+.Toastify__toast--success {
+  background: #d1e7dd;
+  color: #0f5132;
+}
+.Toastify__toast--error {
+  background: #f8d7da;
+  color: #842029;
+}
+
+/* Responsive grid fixes */
+.row {
+  margin-right: 0;
+  margin-left: 0;
+}
+
+/* Image styles */
+img {
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Product card enhancements */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease-in-out;
+}
+.product-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Category title style */
+.category-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #0d6efd;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+/* Brand logo grid */
+.brand-logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.brand-logo {
+  width: 120px;
+  height: 120px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  transition: transform 0.3s ease;
+}
+.brand-logo:hover {
+  transform: scale(1.05);
+}
